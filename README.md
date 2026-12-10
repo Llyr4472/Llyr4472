@@ -4,7 +4,7 @@
 
 *Tonight we shine.*
 
-- Penetration tester at [YetiCyberOps](https://yeticyberops.com.np/), co-founder of the [Y3ti@Sec](https://ctf.yeticyberops.com.np/) CTF team
+- Penetration tester at [YetiCyberOps](https://yeticyberops.com.np/), co-founder of the [Y3ti@Sec](https://y3tisec.github.io/) CTF team
 - Bug bounty hunter on [HackerOne](https://hackerone.com/llyr)
 - B.Sc. CSIT student, Patan Multiple Campus (Tribhuvan University)
 - Writeups on my [blog](https://blog.prashantgiri360.com.np) · notes in my [knowledge base](https://knowledgebase.prashantgiri360.com.np)
